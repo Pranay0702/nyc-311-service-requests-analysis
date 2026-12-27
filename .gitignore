@@ -1,0 +1,27 @@
+# Raw dataset: 187 MB, over GitHub's 100 MB file limit.
+# The compressed copy (dataset.csv.gz) is committed instead.
+dataset.csv
+
+#unnecessary files
+23050330*
+*.docx
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# macOS, Office and editors
+.DS_Store
+~$*
+.vscode/
+.idea/
